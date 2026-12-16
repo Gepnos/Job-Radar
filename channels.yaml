@@ -1,0 +1,76 @@
+# Список Telegram каналов для сборщика вакансий
+# web: true  = канал открывается через t.me/s/<handle>, сборщик читает его без аккаунта
+# web: false = веб-версия закрыта, нужен Telethon (позже, этап 6+)
+# web: null  = ещё не проверен
+# Проверено 16.12.2026
+
+channels:
+  # QA, основное
+  - handle: forallqa
+    title: Job for QA
+    topic: qa
+    subscribers: 22800
+    web: true
+    note: Ручные и автоматизаторы, много удалёнки, ссылки на посты в LinkedIn
+
+  - handle: ingamejob_qa
+    title: "Jobs: QA and Testing | InGameJob"
+    topic: qa
+    subscribers: 12500
+    web: true
+    note: Геймдев QA. Есть еженедельные подборки, которые повторяют уже опубликованные вакансии, хороший тест для удаления дублей
+
+  - handle: qa_jobs_rabota
+    title: Вакансии QA Engineer/Тестировщикам
+    topic: qa
+    subscribers: 5580
+    web: true
+    note: Сеть каналов СЕТИ. Много вакансий РФ и рекламы, нужен фильтр по локации и рекламе
+
+  - handle: qa_jobs
+    title: QA вакансии
+    topic: qa
+    subscribers: 59000
+    web: false
+    note: Самый большой, но это чат, веб-версии нет. Только через Telethon
+
+  # Сербия и релокация
+  - handle: People_IT
+    title: IT PEOPLE
+    topic: general
+    subscribers: 815
+    web: true
+    note: Маленький, но есть хэштеги #qa и #serbia, попадались QA Automation в Белграде
+
+  - handle: opento_dev
+    title: Dev Jobs, вакансии за рубежом
+    topic: general
+    subscribers: 10600
+    web: true
+    note: В основном разработка, но часто Serbia Remote. QA редко, фильтровать по ключевым словам
+
+  - handle: rabotavserbii
+    title: Работа в Сербии
+    topic: serbia
+    web: null
+
+  # Удалёнка и подборки
+  - handle: remote_jobs_relocate
+    title: СЕТИ, вакансии за рубежом
+    topic: remote
+    web: null
+
+  - handle: jobs_juniors_remote
+    title: СЕТИ, удалёнка джунам
+    topic: remote
+    web: null
+
+  - handle: geekjobs
+    title: GeekJob
+    topic: general
+    web: null
+
+  - handle: dou_remote
+    title: DOU remote
+    topic: remote
+    web: null
